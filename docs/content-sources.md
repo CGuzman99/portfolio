@@ -28,7 +28,7 @@ Six routes, each at one URL in both languages; the header carries the EN / ES to
 | --- | --- |
 | `/` | Headline and supporting line; numbered index 01 Fibrant, 02 VDC Plugins, 03 F1 Forecast (one-line summary and stack each); contract block; contact call to action |
 | `/projects` | All five case studies in order, with tags (AI, Construction tech, E-commerce, ML/Data, Finance) |
-| `/projects/[slug]` | Case-study template: sticky metadata column (role, timeframe, stack, client, links); hero visual; Problem, My role, Approach, Outcome; "Code walkthrough available on request"; next project |
+| `/projects/[slug]` | Case-study template: sticky metadata column (role, timeframe, stack, client, links); hero visual; Problem, My role, Approach, Outcome; "Code walkthrough available on request" (not on UtahBIM projects); next project |
 | `/about` | Photo, bio, location line, skills by group, experience, education, languages, credentials, CV downloads (EN and ES) |
 | `/contact` | Form (name, email, company, reason, message) and links to GitHub, LinkedIn, Upwork |
 | `/cv` | Print-styled CV, source of the two PDFs; not linked in the navigation |
@@ -190,8 +190,8 @@ in M6; they state nothing beyond the case-study facts above, plus these:
   frame, by Carlos's decision (M6).
 - **Code excerpts:** none for the UtahBIM projects. The `GatedExternalCommand`
   and `gjkCollisionDetection` excerpts were removed on 2026-10-10 so the case
-  studies don't show how UtahBIM's software works; the code walkthrough stays
-  available on request.
+  studies don't show how UtahBIM's software works, and those case studies
+  offer no code walkthrough either (removed 2026-11-24).
 - **F1 event screenshot:** the 2026 Azerbaijan Grand Prix race page on
   deepspace.com.mx, predicted points chance against points scored. No metric
   is quoted in its caption; the metrics copy may quote are below.

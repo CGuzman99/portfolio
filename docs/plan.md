@@ -24,7 +24,7 @@ All 17 planning items are decided; the table is the source for `docs/decisions.m
 | 3 | Name and domain | Display name Carlos Guzman; domain `cguzman.dev`, email `carlos@cguzman.dev` (bought after launch, 2026-10-10); site URL still read from `NEXT_PUBLIC_SITE_URL`, never hardcoded |
 | 4 | Lineup | Fibrant, VDC Plugins for Revit, F1 Forecast Lab (featured on Home), then Expressus Café, Forge Clash Insight; UtahBIM named and linked |
 | 5 | Case-study facts | Confirmed per project in the Case studies section; unknown outcomes stay as `[PLACEHOLDER]` |
-| 6 | Proof assets | Screenshots of public sites and a Fibrant demo account; SVG diagrams; short code excerpts allowed (UtahBIM included); no repo links, "Code walkthrough available on request"; no video in v1 |
+| 6 | Proof assets | Screenshots of public sites and a Fibrant demo account; SVG diagrams; short code excerpts allowed except for UtahBIM; no repo links; "Code walkthrough available on request" on non-UtahBIM projects only; no video in v1 |
 | 7 | About and CV | Bio, skills by group, experience, education with thesis pending, languages, photo; EN and ES CV PDFs generated from the site |
 | 8 | Contract block | Four kinds of work, remote, through Upwork or directly; links to Upwork and the contact form |
 | 9 | Visual identity | Direction C, "Scientific paper": IBM Plex Serif, Sans and Mono; near-monochrome with a deep-green accent; theme follows the system |
@@ -45,7 +45,7 @@ Six routes, each at one URL in both languages; the header carries the EN / ES to
 | --- | --- |
 | `/` | Headline and supporting line; numbered index 01 Fibrant, 02 VDC Plugins, 03 F1 Forecast (one-line summary and stack each); contract block; contact call to action |
 | `/projects` | All five case studies in order, with tags (AI, Construction tech, E-commerce, ML/Data) |
-| `/projects/[slug]` | Case-study template: sticky metadata column (role, timeframe, stack, client, links); hero visual; Problem, My role, Approach, Outcome; "Code walkthrough available on request"; next project |
+| `/projects/[slug]` | Case-study template: sticky metadata column (role, timeframe, stack, client, links); hero visual; Problem, My role, Approach, Outcome; "Code walkthrough available on request" (not on UtahBIM projects); next project |
 | `/about` | Photo, bio, location line, skills by group, experience, education, languages, credentials, CV downloads (EN and ES) |
 | `/contact` | Form (name, email, company, reason, message) and links to GitHub, LinkedIn, Upwork |
 | `/cv` | Print-styled CV, source of the two PDFs; not linked in the navigation |
@@ -142,7 +142,7 @@ tests/                  Playwright + axe
 docs/decisions.md  docs/content-sources.md
 ```
 
-- **Project record (`content/projects.ts`):** `slug`, `order`, `featured`, `status` (live, commercial, prototype), `timeframe` {start, end or null}, `client` {name, url} or null, `team`, `stack[]`, `tags[]`, `links[]`, `hero` {kind: screenshot or figure, src}. The build fails if any record is missing an MDX file in either locale.
+- **Project record (`content/projects.ts`):** `slug`, `order`, `featured`, `status` (live, commercial, prototype), `timeframe` {start, end or null}, `client` {name, url} or null, `team`, `stack[]`, `tags[]`, `links[]`, `codeWalkthrough` (false for UtahBIM), `hero` {kind: screenshot or figure, src}. The build fails if any record is missing an MDX file in either locale.
 - **i18n:** next-intl without i18n routing, copied from Fibrant (`proxy.ts`, `i18n/request.ts`, the locale action). Cookie `NEXT_LOCALE`; switching calls the server action, then `router.refresh()`; the URL never changes.
 - **MDX:** `@next/mdx` with `rehype-pretty-code` + `shiki`; MDX components map figures, footnotes and code to the design system.
 - **Contact:** server action validates with Zod; rejects a filled honeypot or a submit under 3 seconds; sends with Resend from `RESEND_FROM` (`portfolio@cguzman.dev`, verified in its own free Resend account) to `CONTACT_TO` (`carlos@cguzman.dev`); without `RESEND_FROM` it falls back to the test sender, which only reaches the Resend account owner. The domain switch was config only.

@@ -35,6 +35,8 @@ Usage: `/new-case-study <slug>` (kebab-case, e.g. `forge-clash-insight`).
      a Spanish version.
    - `timeframe` — `{ start, end }`, with `end: null` for "present".
    - `client` — `{ name, url }`, or `null` when Carlos is the client.
+   - `codeWalkthrough` — `false` when the code belongs to a client whose
+     code Carlos can't show (UtahBIM); `true` otherwise. Ask if unsure.
    - `hero` — `{ kind: "screenshot" | "figure", src }`. The asset itself
      arrives in M6; point at the path it will have.
 

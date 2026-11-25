@@ -32,6 +32,11 @@ export const ProjectSchema = z.object({
   tags: z.array(z.enum(TAGS)).min(1),
   links: z.array(link),
   /**
+   * Whether the page ends with "Code walkthrough available on request".
+   * False for UtahBIM's projects: their code is not Carlos's to show.
+   */
+  codeWalkthrough: z.boolean(),
+  /**
    * The case study's lead visual (M6). A screenshot is a base path under
    * public/ that `npm run shots` fills with `<src>.light.png` and
    * `<src>.dark.png`; a figure names its SVG component in
@@ -82,6 +87,7 @@ const records = [
     ],
     tags: ["ai", "finance"],
     links: [{ label: "fibrant.app", url: "https://www.fibrant.app" }],
+    codeWalkthrough: true,
     hero: { kind: "screenshot", src: "/projects/fibrant/hero" },
   },
   {
@@ -115,6 +121,7 @@ const records = [
       { label: "vdcplugins.com", url: "https://vdcplugins.com/" },
       { label: "UtahBIM", url: "https://www.utahbim.com/" },
     ],
+    codeWalkthrough: false,
     hero: { kind: "figure", src: "vdc-system" },
   },
   {
@@ -144,6 +151,7 @@ const records = [
     ],
     tags: ["ml-data", "ai"],
     links: [{ label: "deepspace.com.mx", url: "https://www.deepspace.com.mx/" }],
+    codeWalkthrough: true,
     hero: { kind: "screenshot", src: "/projects/f1-forecast-lab/hero" },
   },
   {
@@ -170,6 +178,7 @@ const records = [
     ],
     tags: ["ecommerce"],
     links: [{ label: "expressus.shop", url: "https://www.expressus.shop/" }],
+    codeWalkthrough: true,
     hero: { kind: "screenshot", src: "/projects/expressus-cafe/hero" },
   },
   {
@@ -195,6 +204,7 @@ const records = [
     ],
     tags: ["construction", "ai"],
     links: [{ label: "UtahBIM", url: "https://www.utahbim.com/" }],
+    codeWalkthrough: false,
     hero: { kind: "figure", src: "forge-clash-flow" },
   },
 ] as const satisfies readonly z.input<typeof ProjectSchema>[];

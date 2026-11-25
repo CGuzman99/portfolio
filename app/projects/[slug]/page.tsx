@@ -68,9 +68,11 @@ export default async function CaseStudyPage({
           <div className="prose-paper mt-8">
             <Content />
           </div>
-          <p className="mt-16 font-mono text-meta text-muted-foreground">
-            {t("walkthrough")}
-          </p>
+          {project.codeWalkthrough && (
+            <p className="mt-16 font-mono text-meta text-muted-foreground">
+              {t("walkthrough")}
+            </p>
+          )}
           <NextProject project={getNextProject(project.slug)} />
         </div>
       </article>
