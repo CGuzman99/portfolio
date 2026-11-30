@@ -51,7 +51,7 @@ export const profile = ProfileSchema.parse({
   },
   email: "carlos@cguzman.dev",
   experience: [
-    { key: "utahbim", start: "2025-08", end: null },
+    { key: "utahbim", start: "2025-08", end: "2026-11" },
     { key: "fibrant", start: "2026", end: null },
     { key: "expressus", start: "2025", end: null },
     { key: "upwork", start: "2024", end: null },

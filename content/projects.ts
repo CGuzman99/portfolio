@@ -95,7 +95,7 @@ const records = [
     order: 2,
     featured: true,
     status: "commercial",
-    timeframe: { start: "2026-02", end: null },
+    timeframe: { start: "2026-02", end: "2026-11" },
     client: UTAHBIM,
     team: {
       en: "Lead developer of the add-in suite; contributor to UtahBIM's subscription app and storefront",

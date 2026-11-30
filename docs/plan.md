@@ -62,7 +62,7 @@ Six routes, each at one URL in both languages; the header carries the EN / ES to
 
 | Role | Dates |
 | --- | --- |
-| Software Engineer (contract via Upwork) · UtahBIM | Aug 2025 – present |
+| Software Engineer (contract via Upwork) · UtahBIM | Aug 2025 – Nov 2026 |
 | Main developer · Fibrant (DeepSpace project) | 2026 – present |
 | Main developer · Expressus Café (DeepSpace project) | 2025 – present |
 | Freelance software developer · Upwork (Top Rated, 100% JSS) | 2024 – present |
@@ -81,7 +81,7 @@ Five case studies, in this order; these rows seed `content/projects.ts` and `doc
 | # | Project | Timeframe | Role and team | Outcome | Links |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Fibrant | Mar 2026 – present | Main developer (DeepSpace project) | Launched | [fibrant.app](https://www.fibrant.app) |
-| 2 | VDC Plugins for Revit | Feb 2026 – present | Lead developer of the add-in suite; contributor to UtahBIM's subscription app and storefront | Commercial product | [vdcplugins.com](https://vdcplugins.com/), [UtahBIM](https://www.utahbim.com/) |
+| 2 | VDC Plugins for Revit | Feb 2026 – Nov 2026 | Lead developer of the add-in suite; contributor to UtahBIM's subscription app and storefront | Commercial product | [vdcplugins.com](https://vdcplugins.com/), [UtahBIM](https://www.utahbim.com/) |
 | 3 | F1 Forecast Lab | May – Jun 2026 | Main developer (DeepSpace project) | Live; qualifying and race models done | [deepspace.com.mx](https://www.deepspace.com.mx/) |
 | 4 | Expressus Café | Jul 2025 – present | Main developer (DeepSpace project) | Live, taking orders | [expressus.shop](https://www.expressus.shop/) |
 | 5 | Forge Clash Insight | Aug 2025 – Mar 2026 | Main developer | Prototype for UtahBIM | [UtahBIM](https://www.utahbim.com/) |
