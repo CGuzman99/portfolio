@@ -3,7 +3,7 @@ import path from "node:path";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
-const SRC = "/about/photo.jpg";
+const SRC = "/about/photo-upscaled.jpg";
 
 /**
  * Carlos's photo on About. Until public/about/photo.jpg is added, a framed
