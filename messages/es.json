@@ -105,11 +105,22 @@
     ],
     "experienceTitle": "Experiencia",
     "experience": {
-      "utahbim": "Desarrollador de software (por contrato vía Upwork) · UtahBIM",
-      "fibrant": "Desarrollador principal · Fibrant (proyecto de DeepSpace)",
-      "expressus": "Desarrollador principal · Expressus Café (proyecto de DeepSpace)",
-      "upwork": "Desarrollador de software freelance · Upwork (Top Rated, 100% JSS)",
-      "fiverr": "Desarrollador freelance · Fiverr (proyectos pequeños en Prolog)"
+      "utahbim": {
+        "title": "Desarrollador de software (por contrato vía Upwork) · UtahBIM",
+        "description": "Dirigí el desarrollo de VDC Plugins, una suite comercial de unos 10 plugins para Revit en C#/.NET 8, y colaboré en la app de suscripciones y la tienda en línea de UtahBIM (Next.js, Prisma, Stripe, Docker). Desarrollador principal de Forge Clash Insight, un prototipo 3D de detección de interferencias con inicio de sesión con Autodesk y Procore, y resúmenes en lenguaje claro generados con un LLM."
+      },
+      "deepspace": {
+        "title": "Desarrollador de software · DeepSpace (Fibrant, Expressus Café, F1 Forecast Lab)",
+        "description": "Desarrollador principal de tres productos de DeepSpace: Fibrant, una plataforma de seguimiento de inversiones multimoneda con un analista de IA multimodelo (Claude, ChatGPT, Gemini); Expressus Café, una tienda en línea que ya recibe pedidos, con Stripe Checkout y cotización de envíos con Skydropx; y F1 Forecast Lab, un pipeline de pronósticos con machine learning en Python y un dashboard en Next.js."
+      },
+      "upwork": {
+        "title": "Desarrollador de software freelance · Upwork",
+        "description": "Top Rated, con 100% de Job Success Score. Trabajo remoto e independiente con clientes, incluido el contrato con UtahBIM."
+      },
+      "fiverr": {
+        "title": "Desarrollador freelance · Fiverr",
+        "description": "Proyectos pequeños en Prolog para clientes."
+      }
     },
     "educationTitle": "Formación",
     "education": "Licenciatura en Ciencias Físico-Matemáticas, UMSNH, {start}–{end} · Pasante; tesis en Cosmología Cuántica de Lazos pendiente.",
@@ -129,9 +140,8 @@
   },
   "cv": {
     "name": "Carlos Guzman",
-    "contactLabel": "Contacto",
-    "projectsTitle": "Proyectos",
-    "stackLabel": "Stack"
+    "title": "Desarrollador de software",
+    "contactLabel": "Contacto"
   },
   "projects": {
     "label": "§ 02",

@@ -15,8 +15,7 @@ export const period = z
 
 export const EXPERIENCE_KEYS = [
   "utahbim",
-  "fibrant",
-  "expressus",
+  "deepspace",
   "upwork",
   "fiverr",
 ] as const;
@@ -52,8 +51,7 @@ export const profile = ProfileSchema.parse({
   email: "carlos@cguzman.dev",
   experience: [
     { key: "utahbim", start: "2025-08", end: "2026-11" },
-    { key: "fibrant", start: "2026", end: null },
-    { key: "expressus", start: "2025", end: null },
+    { key: "deepspace", start: "2025-07", end: null },
     { key: "upwork", start: "2024", end: null },
     { key: "fiverr", start: "2024", end: "2025" },
   ],

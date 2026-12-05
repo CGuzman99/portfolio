@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import { EMAIL, setLocaleCookie } from "./helpers";
 
 const HEADINGS = {
-  en: ["Skills", "Experience", "Education", "Languages", "Credentials", "CV"],
+  en: ["Skills", "Experience", "Education", "Languages", "Credentials", "Resume"],
   es: ["Habilidades", "Experiencia", "Formación", "Idiomas", "Credenciales", "CV"],
 } as const;
 
@@ -22,10 +22,13 @@ for (const locale of ["en", "es"] as const) {
   });
 }
 
-test("both CV links serve a PDF", async ({ page, request, context, baseURL }) => {
+test("both resume links serve a PDF", async ({ page, request, context, baseURL }) => {
   await setLocaleCookie(context, baseURL, "en");
   await page.goto("/about");
-  for (const name of ["Download CV (English, PDF)", "Download CV (Spanish, PDF)"]) {
+  for (const name of [
+    "Download resume (English, PDF)",
+    "Download resume (Spanish, PDF)",
+  ]) {
     const href = await page.getByRole("link", { name }).getAttribute("href");
     const response = await request.get(href!);
     expect(response.status()).toBe(200);

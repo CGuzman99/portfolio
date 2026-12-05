@@ -15,17 +15,20 @@ test("printing /cv drops the site header and footer", async ({ page }) => {
   );
 });
 
-test("the CV lists the email and all five projects", async ({ page }) => {
+test("the CV lists the email, the title and the four roles", async ({
+  page,
+}) => {
   await page.goto("/cv");
   await expect(page.getByRole("link", { name: EMAIL })).toHaveAttribute(
     "href",
     `mailto:${EMAIL}`,
   );
+  await expect(page.getByText("Software Engineer", { exact: true })).toBeVisible();
   await expect(
-    page.getByRole("region", { name: "Projects" }).getByRole("heading", {
+    page.getByRole("region", { name: "Experience" }).getByRole("heading", {
       level: 3,
     }),
-  ).toHaveCount(5);
+  ).toHaveCount(4);
 });
 
 test("/cv is not in the navigation", async ({ page }) => {

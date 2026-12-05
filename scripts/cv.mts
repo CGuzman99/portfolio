@@ -68,12 +68,20 @@ async function main() {
       await page.evaluate(() => document.fonts.ready);
 
       const file = path.join(OUT_DIR, `carlos-guzman-cv-${locale}.pdf`);
-      await page.pdf({
+      const pdf = await page.pdf({
         path: file,
         format: "Letter",
         printBackground: true,
         preferCSSPageSize: true,
       });
+      // The resume must fit on one page. Chromium writes each page as an
+      // uncompressed `/Type /Page` object; `/Type /Pages` is the tree root.
+      const pages = pdf.toString("latin1").match(/\/Type\s*\/Page(?!s)/g);
+      if (pages?.length !== 1) {
+        throw new Error(
+          `${path.relative(ROOT, file)} has ${pages?.length ?? 0} pages, expected 1`,
+        );
+      }
       console.log(`Wrote ${path.relative(ROOT, file)}`);
       await context.close();
     }

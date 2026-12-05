@@ -78,16 +78,20 @@ export default async function AboutPage() {
         </Section>
 
         <Section id="experience-title" title={t("experienceTitle")}>
-          <ul className="space-y-4">
+          <ul className="space-y-6">
             {profile.experience.map((role) => (
-              <li
-                key={role.key}
-                className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:gap-8"
-              >
-                <span>{t(`experience.${role.key}`)}</span>
-                <span className="shrink-0 font-mono text-meta text-muted-foreground sm:pt-1">
-                  <Timeframe timeframe={role} />
-                </span>
+              <li key={role.key}>
+                <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:gap-8">
+                  <h3 className="font-medium">
+                    {t(`experience.${role.key}.title`)}
+                  </h3>
+                  <span className="shrink-0 font-mono text-meta text-muted-foreground sm:pt-1">
+                    <Timeframe timeframe={role} />
+                  </span>
+                </div>
+                <p className="mt-2 text-muted-foreground">
+                  {t(`experience.${role.key}.description`)}
+                </p>
               </li>
             ))}
           </ul>

@@ -41,15 +41,25 @@ Six routes, each at one URL in both languages; the header carries the EN / ES to
 
 **Bio (ES):** Soy Carlos, desarrollador de software en Mérida, Yucatán. Creo plataformas web, herramientas de escritorio y funciones con IA: desde una suite comercial de plugins para Revit hasta una plataforma de seguimiento de inversiones con un analista de IA multimodelo. Estudié Ciencias Físico-Matemáticas, y eso se nota en el trabajo que más disfruto: geometría, matemáticas financieras y modelos que tienen que salir bien. Trabajo a diario con agentes de programación como Claude Code y colaboro de forma remota con equipos de cualquier lugar.
 
-**Experience**
+**Experience** (DeepSpace roles merged into one entry, descriptions added and
+parentheticals moved into them; drafted from the facts in this file and approved
+by Carlos, 2026-12-05)
 
-| Role | Dates |
-| --- | --- |
-| Software Engineer (contract via Upwork) · UtahBIM | Aug 2025 – Nov 2026 |
-| Main developer · Fibrant (DeepSpace project) | 2026 – present |
-| Main developer · Expressus Café (DeepSpace project) | 2025 – present |
-| Freelance software developer · Upwork (Top Rated, 100% JSS) | 2024 – present |
-| Freelance developer · Fiverr (small Prolog projects) | 2024 – 2025 |
+| Role | Dates | Description |
+| --- | --- | --- |
+| Software Engineer (contract via Upwork) · UtahBIM | Aug 2025 – Nov 2026 | Led development of VDC Plugins, a commercial suite of about 10 C#/.NET 8 add-ins for Revit, and contributed to UtahBIM's subscription app and storefront (Next.js, Prisma, Stripe, Docker). Main developer of Forge Clash Insight, a 3D clash-detection prototype with Autodesk and Procore sign-in and plain-language LLM summaries. |
+| Software Engineer · DeepSpace (Fibrant, Expressus Café, F1 Forecast Lab) | Jul 2025 – present | Main developer of three DeepSpace products: Fibrant, a multi-currency investment tracker with a multi-model AI analyst (Claude, ChatGPT, Gemini); Expressus Café, a live online store with Stripe Checkout and Skydropx shipping quotes; and F1 Forecast Lab, a Python machine-learning forecasting pipeline with a Next.js dashboard. |
+| Freelance software developer · Upwork | 2024 – present | Top Rated, 100% Job Success Score. Remote, independent work with clients, including the UtahBIM contract. |
+| Freelance developer · Fiverr | 2024 – 2025 | Small Prolog projects for clients. |
+
+The DeepSpace entry's title "Software Engineer" is Carlos's decision
+(2026-12-05); its start date is Expressus Café's, the earliest of the three
+case-study timeframes.
+
+**Resume (2026-12-05):** the CV's title line is "Software Engineer" /
+"Desarrollador de software". In English the About section and its links say
+"Resume" / "Download resume (…, PDF)"; Spanish keeps "CV". The PDFs fit on one
+page and carry no Projects section.
 
 **Skills:** Web (TypeScript, React, Next.js, Tailwind, shadcn/ui) · Backend and data (PostgreSQL/Supabase, Stripe, Prisma, Docker) · Desktop (C#/.NET 8, Revit API, WPF, Inno Setup) · AI/ML (Claude, OpenAI and Gemini APIs, tool use and agents, Python, XGBoost/LightGBM, scikit-learn) · 3D (Three.js / React Three Fiber, Autodesk Platform Services).
 
@@ -83,10 +93,13 @@ English only.
 | Data and ML pipelines | Pipelines de datos y machine learning |
 | Remote and async-friendly with regular written updates, through Upwork or directly. | Trabajo remoto y asíncrono, con avances por escrito de forma regular, a través de Upwork o directamente. |
 | Software Engineer (contract via Upwork) · UtahBIM | Desarrollador de software (por contrato vía Upwork) · UtahBIM |
-| Main developer · Fibrant (DeepSpace project) | Desarrollador principal · Fibrant (proyecto de DeepSpace) |
-| Main developer · Expressus Café (DeepSpace project) | Desarrollador principal · Expressus Café (proyecto de DeepSpace) |
-| Freelance software developer · Upwork (Top Rated, 100% JSS) | Desarrollador de software freelance · Upwork (Top Rated, 100% JSS) |
-| Freelance developer · Fiverr (small Prolog projects) | Desarrollador freelance · Fiverr (proyectos pequeños en Prolog) |
+| Software Engineer · DeepSpace (Fibrant, Expressus Café, F1 Forecast Lab) | Desarrollador de software · DeepSpace (Fibrant, Expressus Café, F1 Forecast Lab) |
+| Freelance software developer · Upwork | Desarrollador de software freelance · Upwork |
+| Freelance developer · Fiverr | Desarrollador freelance · Fiverr |
+| (UtahBIM description, approved by Carlos 2026-12-05) | Dirigí el desarrollo de VDC Plugins, una suite comercial de unos 10 plugins para Revit en C#/.NET 8, y colaboré en la app de suscripciones y la tienda en línea de UtahBIM (Next.js, Prisma, Stripe, Docker). Desarrollador principal de Forge Clash Insight, un prototipo 3D de detección de interferencias con inicio de sesión con Autodesk y Procore, y resúmenes en lenguaje claro generados con un LLM. |
+| (DeepSpace description, approved by Carlos 2026-12-05) | Desarrollador principal de tres productos de DeepSpace: Fibrant, una plataforma de seguimiento de inversiones multimoneda con un analista de IA multimodelo (Claude, ChatGPT, Gemini); Expressus Café, una tienda en línea que ya recibe pedidos, con Stripe Checkout y cotización de envíos con Skydropx; y F1 Forecast Lab, un pipeline de pronósticos con machine learning en Python y un dashboard en Next.js. |
+| (Upwork description, approved by Carlos 2026-12-05) | Top Rated, con 100% de Job Success Score. Trabajo remoto e independiente con clientes, incluido el contrato con UtahBIM. |
+| (Fiverr description, approved by Carlos 2026-12-05) | Proyectos pequeños en Prolog para clientes. |
 | Skill groups: Web · Backend and data · Desktop · AI/ML · 3D | Web · Backend y datos · Escritorio · IA/ML · 3D |
 | Claude, OpenAI and Gemini APIs, tool use and agents | APIs de Claude, OpenAI y Gemini, tool use y agentes |
 | Spanish (native) · English (intermediate, conversational) | Español (nativo) · Inglés (intermedio, conversacional) |

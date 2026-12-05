@@ -5,7 +5,7 @@
     "notFoundTitle": "Page not found",
     "projectsTitle": "Projects",
     "aboutTitle": "About",
-    "cvTitle": "CV",
+    "cvTitle": "Resume",
     "contactTitle": "Contact"
   },
   "skipLink": "Skip to content",
@@ -105,11 +105,22 @@
     ],
     "experienceTitle": "Experience",
     "experience": {
-      "utahbim": "Software Engineer (contract via Upwork) · UtahBIM",
-      "fibrant": "Main developer · Fibrant (DeepSpace project)",
-      "expressus": "Main developer · Expressus Café (DeepSpace project)",
-      "upwork": "Freelance software developer · Upwork (Top Rated, 100% JSS)",
-      "fiverr": "Freelance developer · Fiverr (small Prolog projects)"
+      "utahbim": {
+        "title": "Software Engineer (contract via Upwork) · UtahBIM",
+        "description": "Led development of VDC Plugins, a commercial suite of about 10 C#/.NET 8 add-ins for Revit, and contributed to UtahBIM's subscription app and storefront (Next.js, Prisma, Stripe, Docker). Main developer of Forge Clash Insight, a 3D clash-detection prototype with Autodesk and Procore sign-in and plain-language LLM summaries."
+      },
+      "deepspace": {
+        "title": "Software Engineer · DeepSpace (Fibrant, Expressus Café, F1 Forecast Lab)",
+        "description": "Main developer of three DeepSpace products: Fibrant, a multi-currency investment tracker with a multi-model AI analyst (Claude, ChatGPT, Gemini); Expressus Café, a live online store with Stripe Checkout and Skydropx shipping quotes; and F1 Forecast Lab, a Python machine-learning forecasting pipeline with a Next.js dashboard."
+      },
+      "upwork": {
+        "title": "Freelance software developer · Upwork",
+        "description": "Top Rated, 100% Job Success Score. Remote, independent work with clients, including the UtahBIM contract."
+      },
+      "fiverr": {
+        "title": "Freelance developer · Fiverr",
+        "description": "Small Prolog projects for clients."
+      }
     },
     "educationTitle": "Education",
     "education": "Physics and Mathematics, Universidad Michoacana de San Nicolás de Hidalgo, {start}–{end} · Coursework completed; thesis on loop quantum cosmology pending.",
@@ -118,9 +129,9 @@
     "credentialsTitle": "Credentials",
     "credentials": "Upwork Top Rated · 100% JSS",
     "linksTitle": "Profiles",
-    "cvTitle": "CV",
-    "cvEn": "Download CV (English, PDF)",
-    "cvEs": "Download CV (Spanish, PDF)",
+    "cvTitle": "Resume",
+    "cvEn": "Download resume (English, PDF)",
+    "cvEs": "Download resume (Spanish, PDF)",
     "profiles": {
       "github": "GitHub",
       "linkedin": "LinkedIn",
@@ -129,9 +140,8 @@
   },
   "cv": {
     "name": "Carlos Guzman",
-    "contactLabel": "Contact",
-    "projectsTitle": "Projects",
-    "stackLabel": "Stack"
+    "title": "Software Engineer",
+    "contactLabel": "Contact"
   },
   "projects": {
     "label": "§ 02",

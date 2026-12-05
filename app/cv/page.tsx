@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
 import { Timeframe } from "@/components/case-study/timeframe";
-import { getCaseStudy } from "@/content/mdx";
 import { profile, type SkillGroup } from "@/content/profile";
-import { projects } from "@/content/projects";
-import { normalizeAppLocale } from "@/i18n/config";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");
@@ -27,14 +24,14 @@ function Section({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className="mt-8 print:mt-5">
+    <section aria-labelledby={id} className="mt-8 print:mt-4">
       <h2
         id={id}
         className="border-b border-border pb-1 font-mono text-meta font-normal tracking-wider text-muted-foreground uppercase"
       >
         {title}
       </h2>
-      <div className="mt-3">{children}</div>
+      <div className="mt-3 print:mt-2">{children}</div>
     </section>
   );
 }
@@ -49,12 +46,9 @@ function display(url: string) {
  * scripts/cv.mts (`npm run cv`). Not linked from the navigation.
  */
 export default async function CvPage() {
-  const [locale, t, tAbout, tHome, tCase] = await Promise.all([
-    getLocale().then(normalizeAppLocale),
+  const [t, tAbout] = await Promise.all([
     getTranslations("cv"),
     getTranslations("about"),
-    getTranslations("home"),
-    getTranslations("caseStudy"),
   ]);
   const skills = tAbout.raw("skills") as SkillGroup[];
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
@@ -70,13 +64,11 @@ export default async function CvPage() {
     <main
       id="main"
       tabIndex={-1}
-      className="mx-auto w-full max-w-3xl flex-1 px-6 py-16 text-meta leading-relaxed outline-none sm:px-8 print:max-w-none print:p-0 print:text-[10pt]"
+      className="mx-auto w-full max-w-3xl flex-1 px-6 py-16 text-meta leading-relaxed outline-none sm:px-8 print:max-w-none print:p-0 print:text-[9.5pt] print:leading-normal"
     >
       <header>
         <h1 className="font-serif text-h2 font-medium">{t("name")}</h1>
-        <p className="mt-1 font-serif text-h3">
-          {tHome.rich("headline", { brand: (chunks) => chunks })}
-        </p>
+        <p className="mt-1 font-serif text-h3">{t("title")}</p>
         <p className="mt-2 text-muted-foreground">{tAbout("location")}</p>
         <ul
           aria-label={t("contactLabel")}
@@ -92,7 +84,7 @@ export default async function CvPage() {
         </ul>
       </header>
 
-      <p className="mt-6">{tAbout("bio")}</p>
+      <p className="mt-6 print:mt-4">{tAbout("bio")}</p>
 
       <Section id="cv-skills" title={tAbout("skillsTitle")}>
         <dl className="grid gap-x-4 gap-y-1 sm:grid-cols-[9rem_minmax(0,1fr)] print:grid-cols-[9rem_minmax(0,1fr)]">
@@ -106,53 +98,20 @@ export default async function CvPage() {
       </Section>
 
       <Section id="cv-experience" title={tAbout("experienceTitle")}>
-        <ul className="space-y-1">
+        <ul className="space-y-3 print:space-y-2">
           {profile.experience.map((role) => (
-            <li
-              key={role.key}
-              className="flex flex-col sm:flex-row sm:justify-between sm:gap-6 print:flex-row print:justify-between print:gap-6"
-            >
-              <span>{tAbout(`experience.${role.key}`)}</span>
-              <span className="shrink-0 font-mono text-muted-foreground">
-                <Timeframe timeframe={role} />
-              </span>
+            <li key={role.key} className="break-inside-avoid">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:gap-6 print:flex-row print:justify-between print:gap-6">
+                <h3 className="font-medium">
+                  {tAbout(`experience.${role.key}.title`)}
+                </h3>
+                <span className="shrink-0 font-mono text-muted-foreground">
+                  <Timeframe timeframe={role} />
+                </span>
+              </div>
+              <p className="mt-1">{tAbout(`experience.${role.key}.description`)}</p>
             </li>
           ))}
-        </ul>
-      </Section>
-
-      <Section id="cv-projects" title={t("projectsTitle")}>
-        <ul className="space-y-4">
-          {projects.map((project) => {
-            const { meta } = getCaseStudy(project.slug, locale);
-            return (
-              <li key={project.slug} className="break-inside-avoid">
-                <div className="flex flex-col sm:flex-row sm:justify-between sm:gap-6 print:flex-row print:justify-between print:gap-6">
-                  <h3 className="font-serif text-body font-medium">
-                    {meta.title}
-                    {project.client && (
-                      <span className="font-sans text-meta font-normal text-muted-foreground">
-                        {" "}
-                        · {project.client.name}
-                      </span>
-                    )}
-                  </h3>
-                  <span className="shrink-0 font-mono text-muted-foreground">
-                    <Timeframe timeframe={project.timeframe} />
-                  </span>
-                </div>
-                <p className="text-muted-foreground">
-                  <span className="sr-only">{tCase("role")}: </span>
-                  {project.team[locale]}
-                </p>
-                <p className="mt-1">{meta.summary}</p>
-                <p className="mt-1 font-mono text-muted-foreground">
-                  <span className="sr-only">{t("stackLabel")}: </span>
-                  {project.stack.join(" · ")}
-                </p>
-              </li>
-            );
-          })}
         </ul>
       </Section>
 
